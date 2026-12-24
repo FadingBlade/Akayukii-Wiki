@@ -11,7 +11,7 @@ Community encyclopedia for **AKAYUKI: Steel Blossoms Red** on Roblox.
 
 ## Local development
 
-Requires Node.js 22.12.0 or newer.
+Requires Node.js 22 or newer.
 
 ```bash
 npm install
@@ -33,14 +33,14 @@ Wiki articles are Markdown or MDX files under `src/content/docs/`. Add images to
 
 ## Deployment
 
-Connect this repository to Cloudflare Pages:
+This repository is connected to the Cloudflare Pages project `akayukii-wiki`.
 
 - Production branch: `main`
 - Build command: `npm run build`
 - Build output directory: `dist`
-- Environment variable: `NODE_VERSION=22.12.0`
+- Environment variable: `NODE_VERSION=22`
 
-Cloudflare Pages will rebuild the wiki when commits are pushed to `main`.
+Cloudflare Pages automatically builds and publishes commits pushed to `main`.
 
 ## Editorial policy
 
