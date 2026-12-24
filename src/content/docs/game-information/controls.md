@@ -1,43 +1,55 @@
 ---
-title: 'Controls & Settings'
-description: 'Keyboard and mouse inputs, menus and settings.'
+title: 'Controls'
+description: 'PC, console and mobile inputs.'
 sidebar:
   order: 3
 ---
 
-These are community-reported PC controls. The in-game **Controls** menu is the final word.
+## PC
 
-| Action | Input | Notes |
-| --- | --- | --- |
-| Move | **W A S D** | |
-| Draw or sheathe | **E** | One source reports **Z** |
-| Slash | **Hold left click + swipe** | The swipe direction steers the cut |
-| Lock on | **Q** | A "Q lock on" prompt appears on screen |
-| Kick | **F** | Reported, not confirmed |
-| Dash | **Shift** | Reported, not confirmed |
-| Menu | **M** | In the arena, after spawning |
-| Blood flick | **R** | Dual wield only; restores all poise |
-| Switch blade hand | **K** | Tachi: One Hand style |
-
-Mobile uses its own on-screen buttons. No reliable list of mobile or console inputs was found.
-
-## Menus
-
-| Menu | How to reach it |
+| Key | Action |
 | --- | --- |
-| Codes | Main menu, or **M → Codes** |
-| Settings | **M → Settings** (includes Mouse Sensitivity) |
-| Character | Title screen. Tabs: Hair, Outfit, Accessory, Face, Sword, Blood, Effect |
-| Server browser | Main menu (added in 1.4.5) |
+| W A S D | Move |
+| Left click | Hold and swipe to draw; thrust with blade out |
+| Mouse | Steer the blade |
+| E | Take hold of or sheathe the sword |
+| Z | Unequip (sheathes first) |
+| X | Draw with no poise cost |
+| Q / Right click | Lock on or off / cycle target |
+| F | Kick |
+| Shift / Space | Dash / jump |
+| G | Bow (both bow to start a 1v1) |
+| K | Swap hip or sword hand |
+| R | Throw tanto (hold to aim). With Dual Wield, blood flick |
+| T | Lantern: tap to equip, hold for light |
+| C | Climbing gear. Left and right click work the picks |
+| J | Shamisen |
+| M | Menu |
+| Tab | Leaderboard |
+| L / B / U / H | Front view / free cam / next camera view / hide UI |
+| P | Skip to the arena from the dojo |
+| / | Chat |
 
-Update 1.4.0 added settings for kicks, graphics and draw sensitivity. Update 1.4.1 added free cam and a player transparency mode.
+**In menus:** E select, Q back, A and D change page, W and S or arrows scroll.
 
-## Heads-up display
+## Console
 
-- **Staggered** can appear above your health bar.
-- The **kill feed** is on the right.
-- Your **level** and **Ryō** are at the bottom right.
+| Button | Action |
+| --- | --- |
+| Square (hold) | Grip or sheathe (unequip) |
+| R2 / L2 | Draw / draw with no poise cost |
+| Right stick | Steer the blade |
+| L1 / R1 | Lock on / cycle target |
+| L3 / X | Dash / jump |
+| Circle | Wipe blade |
+| Triangle | Front view; hold in the dojo to skip |
+| D-pad up / right / down / left | Swap hip / kick / bow / chat |
+| R3 / Touchpad | Leaderboard / menu |
+
+## Mobile
+
+Left thumb moves, dragging on the right steers, a flick right or down draws, and a tap stabs. On-screen buttons cover equip, lock, calm draw, wipe, hip swap, kick, dash, bow, leaderboard and menu.
 
 ## Sources
 
-[Katana controls](https://akayuki-steel-blossoms-red.wiki/combat/akayuki-steel-blossoms-red-katana-controls) · [Menus and controls](https://akayuki-steel-blossoms-red.wiki/settings/akayuki-steel-blossoms-red-menus-and-controls) · [Beginner guide](https://akayukiwiki.wiki/beginner-guide/) · [Update log](https://akayuki-steel-blossoms-red.wiki/updates) · [Tachi guide](https://akayuki.codes/guides/tachi/)
+[Community Trello board](https://trello.com/b/MI7oM9YQ/akayuki-steel-blossoms-red-trello) (export of 24 December 2026)

@@ -1,27 +1,21 @@
 ---
 title: 'Beginner Guide'
-description: 'Your first session: dojo, first fights, first forge upgrade.'
+description: 'Your first session.'
 sidebar:
   order: 2
 ---
 
-## Your first ten minutes
+1. **Finish the dojo tutorial** (or press **P** to skip to the arena).
+2. **Redeem [codes](/items/codes/)** and roll a [family name](/mechanics/family-names/).
+3. **Learn to draw:** hold left click and swipe. **E** sheathes.
+4. **Watch your [poise](/mechanics/poise/).** Stop before the bar turns red, and wipe your blade only when safe.
+5. **Do your daily quests.** Six of them pay a bonus.
+6. **Forge at level 5**, then every five levels.
+7. **At level 10** you move to the Main Arena.
+8. **Unlock more weapons:** the [Tanto](/weapons/tanto/) is cheapest, then the [Tachi](/weapons/tachi/).
 
-1. **Do the dojo tutorial.** It has six steps. Finishing it completes the first Path of the Sword objective. Skipping it does not.
-2. **Use a mouse if you can.** Swings follow your swipe, and trackpads often miss it.
-3. **Draw your blade** (reported as **E**), then **hold left click and swipe** to cut.
-4. **Raise Mouse Sensitivity** under **M → Settings** if swipes do not register.
-5. **Redeem [codes](/items/codes/)** for free Ryō, Rename Spins and XP boosts.
-6. **Visit the forge at level 5.** Upgrades are not applied automatically.
-
-## Tips
-
-- **Cuts decide fights, not health bars.** A clean hit can kill at once, so distance and angle matter more than level.
-- **Watch your poise.** Swinging, clashing and dashing are risky when you are nearly Staggered. See [Poise](/mechanics/poise/).
-- **Losing a limb is not the end.** You can sometimes keep fighting.
-- **Check behind you.** Attacks from the rear land like any other.
-- **Spend Rename Spins** in the Character menu, and read the full buff list before confirming a name.
+Use a mouse if you can, and raise Mouse Sensitivity in **M → Settings** if swipes do not register.
 
 ## Sources
 
-[Akayuki Wiki beginner guide](https://akayukiwiki.wiki/beginner-guide/) · [Combat guide](https://akayuki-steel-blossoms-red.wiki/combat/akayuki-steel-blossoms-red-combat-guide) · [akayuki.codes beginner guide](https://akayuki.codes/guides/beginner-guide/)
+[Community Trello board](https://trello.com/b/MI7oM9YQ/akayuki-steel-blossoms-red-trello) (export of 24 December 2026), [dojo tutorial notes](https://akayukiwiki.wiki/beginner-guide/)

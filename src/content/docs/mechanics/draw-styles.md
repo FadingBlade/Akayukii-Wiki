@@ -1,28 +1,19 @@
 ---
 title: 'Draw Styles'
-description: 'Iai, Dual Wield and Tachi One Hand compared.'
+description: 'Iai, Dual Wield and Tachi One Hand.'
 sidebar:
   order: 4
 ---
 
-| Style | Strengths | Trade-offs |
-| --- | --- | --- |
-| **Iai** | Longer dash, faster draw and sheathe, cuts through blades, regains poise on kills | Draw-cuts only; can be parried |
-| **Dual Wield** | Two katanas; draw-cuts cut through blades; hits cost less poise; blood flick restores poise | Draws cost more poise; a still guard parries them |
-| **Tachi: One Hand** | 1.12× movement, 1.2× sprint, quick blade wipe | Guard easier to deflect; 25% higher swing and clash costs |
+| Style | Price (Ryō) | Strengths | Trade-offs |
+| --- | --- | --- | --- |
+| **Katana** | Free | +5% walk speed | None |
+| **Iai** | 30,000 | 35% longer dash, faster draw and sheathe, cuts through blades, poise back on kills | Draw-cuts only; a miss can be parried |
+| **Dual Wield** | 20,000 | Two katanas, hits take less poise, blood flick (**R**) restores all poise | Draws cost more poise; a still guard parries them |
+| **Tachi: One Hand** | 30,000 | Quicker on foot, longer dash, more reach, faster wipe | Requires the Tachi first |
 
-## Iai
-
-The high-risk, high-reward style. You commit to a single draw-cut, so a miss leaves you open. Update 1.3.12 reduced the Iai lean to fix point-blank draws.
-
-## Dual Wield
-
-One katana sits at each hip and both are drawn together.
-
-## Tachi: One Hand
-
-Added in 1.4.1. It costs **30,000 Ryō**, or can be unlocked with a game pass. Press **K** to switch the hand holding the blade.
+All three paid styles are also sold as [game passes](/items/gamepasses/). **K** swaps hip, or sword hand when one-handed.
 
 ## Sources
 
-[Combat guide](https://akayuki-steel-blossoms-red.wiki/combat/akayuki-steel-blossoms-red-combat-guide) · [Katanas](https://akayukicodes.top/weapons/katanas/) · [Tachi guide](https://akayuki.codes/guides/tachi/)
+[Community Trello board](https://trello.com/b/MI7oM9YQ/akayuki-steel-blossoms-red-trello) (export of 24 December 2026), [Tachi guide](https://akayuki.codes/guides/tachi/)

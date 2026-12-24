@@ -1,15 +1,21 @@
 ---
 title: 'Game Mechanics'
-description: 'The systems that drive fights and progression.'
+description: 'The systems behind fights and progression.'
 sidebar:
   order: 1
 ---
 
-| System | What it covers |
+| System | Covers |
 | --- | --- |
-| [Combat](/mechanics/combat/) | Swipe-based swings, dismemberment, duels |
-| [Poise](/mechanics/poise/) | The resource behind staggering and recovery |
-| [Draw Styles](/mechanics/draw-styles/) | Iai, Dual Wield and One Hand |
-| [Quests & Progression](/mechanics/progression/) | XP, Path of the Sword, achievements |
-| [The Forge](/mechanics/forge/) | Blade upgrades |
-| [Family Names](/mechanics/family-names/) | Rolls, rarities and buffs |
+| [Combat](/mechanics/combat/) | Swinging, clashing, wiping, duels |
+| [Poise & Stagger](/mechanics/poise/) | Exhaustion |
+| [Draw Styles](/mechanics/draw-styles/) | Iai, Dual Wield, One Hand |
+| [Levels & XP](/mechanics/progression/) | Milestones |
+| [The Forge](/mechanics/forge/) | Upgrading |
+| [Family Names](/mechanics/family-names/) | Odds and buffs |
+| [Quests](/mechanics/quests/) | All quest types |
+| [Killstreaks & Rankings](/mechanics/leaderboards/) | Buffs, leaderboards, rating |
+
+## Sources
+
+[Community Trello board](https://trello.com/b/MI7oM9YQ/akayuki-steel-blossoms-red-trello) (export of 24 December 2026)

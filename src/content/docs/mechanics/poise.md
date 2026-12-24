@@ -1,29 +1,32 @@
 ---
-title: 'Poise'
-description: 'Poise costs and ways to recover it.'
+title: 'Poise & Stagger'
+description: 'What fills the poise bar, how to drain it, and what stagger does.'
 sidebar:
   order: 3
 ---
 
-**Poise** is spent by fighting. When it runs low you can be **Staggered**.
+**Poise** is exhaustion: a bar that **fills** as you exert yourself, to stop spam. If it fills to red, you are **staggered**.
 
-## Known values
+## What fills it
 
-| Action | Effect | Since |
-| --- | --- | --- |
-| Iai draw-cut | Costs 40 poise (was 57.5) | 1.3.11 |
-| Iai kill | Restores 40% poise (was 35%) | 1.3.11 |
-| Iai blade clash | Your blade takes 5% less; the other takes 10 more | 1.3.11 |
-| Dual wield blood flick (**R**) | Restores all poise | Reported |
-| Tachi quick blade wipe (One Hand) | Restores one third | 1.4.1 |
-| Tachi: One Hand swings and clashes | Cost 25% more | 1.4.1 |
+- Jumping and dashing
+- Draw-cuts and swings
+- Kicking
+- Clashing blades (and possibly parrying)
+- Izanami's scream
 
-Jumping also costs poise. One community guide suggests sheathing your sword to reduce that cost.
+## What drains it
 
-:::note
-Later updates may have changed these numbers. No full poise table has been published.
-:::
+- [Wiping your weapon](/mechanics/combat/)
+- Waiting
+- Poise recovery and toughness buffs from [names](/mechanics/family-names/) and forging
+
+**X** draws with no poise cost.
+
+## Stagger
+
+While staggered you walk much slower, dash shorter, cannot jump, see less, and your weapon briefly gets stuck.
 
 ## Sources
 
-[Poise system](https://akayuki-steel-blossoms-red.wiki/combat/akayuki-steel-blossoms-red-poise-system) · [Tachi guide](https://akayuki.codes/guides/tachi/) · [Bamboo course guide](https://akayukigame.wiki/weapons/tachi)
+[Community Trello board](https://trello.com/b/MI7oM9YQ/akayuki-steel-blossoms-red-trello) (export of 24 December 2026)

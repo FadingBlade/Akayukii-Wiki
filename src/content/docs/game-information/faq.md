@@ -1,24 +1,25 @@
 ---
 title: 'FAQ'
-description: 'Quick answers to common questions.'
+description: 'Quick answers.'
 sidebar:
   order: 4
 ---
 
 ### Is there a maximum level?
-The final blade upgrade unlocks at level 50. Tachi stages at levels 70 and 80 were reported for update 1.4.2, so levels appear to continue past 50.
+Katana upgrades end at 50, but levels keep going: Tachi stages need up to level 75.
+
+### How do I get the Tachi?
+Beat Izanami and light the temple bonfire. See [Tachi](/weapons/tachi/).
+
+### Where is the Blue Lotus?
+At the Mountain's Foot. Use climbing gear.
 
 ### Do codes work more than once?
-No. Each code pays out once per account, and capitals and punctuation must match.
+No, once per account.
 
-### Does 30,000 Ryō buy the Tachi?
-No. It buys the **One Hand** draw style. See [Tachi](/weapons/tachi/).
+### Do skins make me stronger?
+No. Family names and forge upgrades do.
 
-### Do skins make my sword stronger?
-No. Skins change appearance only.
+## Sources
 
-### Is this the Guardian Tales Akayuki?
-No. This wiki covers only the Roblox game by spidermanguy999.
-
-### Where do I report a mistake?
-Open an issue or pull request on [GitHub](https://github.com/FadingBlade/Akayukii-Wiki). See [Contributing](/community/).
+[Community Trello board](https://trello.com/b/MI7oM9YQ/akayuki-steel-blossoms-red-trello) (export of 24 December 2026)

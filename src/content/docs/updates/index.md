@@ -5,56 +5,37 @@ sidebar:
   order: 1
 ---
 
-Official patch notes are posted in the Discord. This history comes from community records of them.
+## 1.5.1 (current)
 
-## 1.5.1: Ronin Update (current)
-No patch notes found yet.
-
-## 1.5.0: Ronin Update
-No reliable patch notes found. The `RONIN2K26` code is associated with the Ronin release.
-
-## 1.4.6
-No patch notes found.
+- **Shiro weapon skins:** white versions of the Kuro skins, droppable from the Ronin Outpost war chest
+- **Smarter rōnin:** they path around obstacles, stay out of the river, switch to reachable targets and wade instead of drowning
+- **1v1:** drawn blades stay drawn; Tachi and Odachi draw themselves after respawn, with protection
+- **Wanderer:** the Flat Hat is no longer sold and now drops from him
+- Camp chests give 200, 400 and 700 XP; dying in the outpost keeps climbing gear equipped
+- The forge weapon row scrolls; the Odachi black skin is renamed Kuro Odachi
+- Fixes for drifting swords and sheaths, sheath crests, the lantern in caves, hat cloth, phone underwater tint and performance
 
 ## 1.4.5
-- Smoother combat
-- Server browser in the main menu
-- Christmas tree moved out of the arena
+Smoother combat, a server browser, and the Christmas tree moved out of the arena.
 
 ## 1.4.4
-- Bug fixes and performance work
-- Christmas login event part 1 (from 1 December, 00:00 GMT)
+Only player kills count toward killstreaks. Christmas event from 1 December, bug fixes.
 
 ## 1.4.3
-- New code `PVE2026CODE`
+Duel rating added.
 
 ## 1.4.2
-- Tachi stages Shinuchi and Ikazuchi
-- Two-handed Tachi harder to deflect
+New Tachi stages.
 
-## 1.4.1 (17 November 2026)
-- Console support
-- Tachi: One Hand draw style and cheaper Tachi upgrades
-- Free cam, player transparency mode, better lock-on
-- Walk speed up 5% for katana and Tachi
-- Bug fixes
+## 1.4.1
+Console support, Tachi: One Hand, free cam, transparency mode, better lock-on.
 
-Other sources date this update 19 or 26 November.
+## 1.4.0
+Temple, sumo rings, story quests, Items menu, new hair and faces.
 
-## 1.4.0 (13 November 2026)
-- Hill temple with bonfires and NPCs, and a hidden weapon
-- Sumo rings and story quests with an Items menu
-- 7 hairstyles and 2 faces
-- Kick, graphics and draw sensitivity settings
-
-## 1.3.12
-- Less Iai lean, fixing point-blank draws
-
-## 1.3.11
-- Iai draw-cut cost 57.5 → 40; kill recovery 35% → 40%
-- 1v1 targeting fixes and "First to 3 kills" card
-- Full buffs visible after a name spin
+## 1.3.11 – 1.3.12
+Iai balance and point-blank fixes.
 
 ## Sources
 
-[Fan update log](https://akayuki-steel-blossoms-red.wiki/updates) · [Tachi guide](https://akayuki.codes/guides/tachi/) · [akayukicodes.net](https://akayukicodes.net/akayuki-wiki/) · [Official game page](https://www.roblox.com/games/137434708718714/AKAYUKI-Steel-Blossoms-Red)
+[Community Trello board](https://trello.com/b/MI7oM9YQ/akayuki-steel-blossoms-red-trello) (export of 24 December 2026), [fan update log](https://akayuki-steel-blossoms-red.wiki/updates) (versions before 1.5)

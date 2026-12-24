@@ -1,37 +1,32 @@
 ---
-title: 'Quests & Progression'
-description: 'XP, levels, quests and achievements.'
+title: 'Levels & XP'
+description: 'How XP works and what levelling unlocks.'
 sidebar:
   order: 5
 ---
 
-## Experience
+## Earning XP
 
-You earn XP from defeating players and NPC enemies, and from quest objectives. Kill XP varies: recorded examples include +105 XP for a kill and +150 XP for a quest.
+- Kill bots. Rarer bots (shown by name colour) give more.
+- Kill players.
+- Defeat [Izanami](/characters/izanami/).
+- Do [quests](/mechanics/quests/).
+- Fight in [bonus areas](/locations/): 1.5x, or 2x at the temple from level 50.
 
-## Path of the Sword
+## XP required
 
-The main quest line. Its tracker shows **48** objectives.
+Level 1 to 2 takes **300 XP**, and each level needs about **10% more** (300, 330, 363 and so on). Levels go well past 50.
 
-| Objective | Reward |
+## Milestones
+
+| Level | Unlock |
 | --- | --- |
-| Finish the dojo tutorial | 50 XP and about 25 Ryō |
-| Wound fighters 30 times | 150 XP |
-
-The other objectives are not documented yet. Update 1.4.0 also added story quests and an **Items** menu.
-
-## Achievements
-
-| Achievement | Requirement |
-| --- | --- |
-| Global leaderboard | Reach #1 on **Unbroken**, **Most Deadly** or **Seasoned** (any one) |
-| Bonfires | Light every bonfire on the map |
-| Pumpkin Samurai | Help defeat the Halloween 2026 boss |
-
-## Level unlocks
-
-Blade upgrades arrive every five levels (see [The Forge](/mechanics/forge/)). Some accessories are level-locked (see [Customisation](/characters/customisation/)).
+| Every 5, up to 50 | Katana forge upgrade |
+| 10 | Move to the Main Arena |
+| 20 | Duel rating |
+| 50 | 2x XP and Ryō at the temple |
+| 60 / 70 / 75 | Tachi stages 5 / 6 / 7 |
 
 ## Sources
 
-[Permanent quests](https://akayuki-steel-blossoms-red.wiki/progression/akayuki-steel-blossoms-red-permanent-quests) · [Leveling guide](https://akayuki-steel-blossoms-red.wiki/progression/akayuki-steel-blossoms-red-fast-leveling) · [Update log](https://akayuki-steel-blossoms-red.wiki/updates)
+[Community Trello board](https://trello.com/b/MI7oM9YQ/akayuki-steel-blossoms-red-trello) (export of 24 December 2026)

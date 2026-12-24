@@ -1,42 +1,37 @@
 ---
 title: 'Combat'
-description: 'Swipe-based katana combat, dismemberment and duels.'
+description: 'Swinging, clashing, kicking, wiping and arenas.'
 sidebar:
   order: 2
 ---
 
 ## Swinging
 
-Attacks are steered by hand: hold left click and swipe, and the blade follows. For a close-range cut, step in, move the mouse left, then hold and swipe right.
+Hold left click and swipe to draw, then steer the blade with the mouse. With the blade out, a click thrusts. Clean cuts can kill outright or take limbs.
 
-## Hits and wounds
+## Clashing
 
-- A clean cut to the body or neck can **kill instantly**, including by cutting an opponent in half.
-- A weaker or off-target cut can remove an **arm or leg**. A wounded fighter may keep fighting.
-- There is no reported damage bonus for hitting from behind.
-- Skill matters more than level: reach, angle and timing let new players beat veterans.
+Two blades touching is a **clash**, which can lead to a parry. Every clash costs [poise](/mechanics/poise/).
 
-## Defence
+## Kicking
 
-Blades collide. A guard can parry, and clashes cost [poise](/mechanics/poise/). Update 1.3.11 stopped clean hits from passing through bodies at point-blank range.
+**F** knocks an opponent back and sends severed limbs flying.
+
+## Weapon wipe
+
+Wiping recovers poise and cleans blood off the blade. The animation cannot be cancelled and leaves you open, so make space first.
+
+## Duels
+
+Lock on with **Q**, then press **G** to bow. When both players bow, a 1v1 begins. Since 1.5.1 a 1v1 no longer sheathes a drawn blade, and Tachi and Odachi draw themselves after respawn while both fighters are protected.
 
 ## Reported combos
 
 | Combo | Inputs |
 | --- | --- |
-| Dash Kick | Dash, kick (**F**), then follow with sword attacks |
-| Dash Cut | Dash in, then Downward Cut |
-
-Timing has not been tested by the sources. Other named moves are Side Dash, Lock On, Draw, Sheath and Wipe Sword.
-
-## Arenas
-
-New players start in a beginner arena and later move to the main arena, where opponents are tougher. What triggers the move is unconfirmed.
-
-## Duels
-
-A 1v1 challenge is **first to 3 kills**. Lock on to an opponent with **Q**. Update 1.4.0 added **sumo rings** to the map.
+| Dash Kick | Dash, kick, then sword attacks |
+| Dash Cut | Dash in, then a downward cut |
 
 ## Sources
 
-[ArcadeWiki](https://arcadewiki.com/games/akayuki/beginner-guide/) · [Roonby guide](https://roonby.com/2026/11/12/akayuki-steel-blossoms-red-roblox-guide-fast-leveling-best-katanas-and-pvp-combos/amp/) · [Combat guide](https://akayuki-steel-blossoms-red.wiki/combat/akayuki-steel-blossoms-red-combat-guide) · [Weapons and combat mechanics](https://akayukigame.wiki/weapons/akayuki-weapons) · [Update log](https://akayuki-steel-blossoms-red.wiki/updates)
+[Community Trello board](https://trello.com/b/MI7oM9YQ/akayuki-steel-blossoms-red-trello) (export of 24 December 2026), [Roonby guide](https://roonby.com/2026/11/12/akayuki-steel-blossoms-red-roblox-guide-fast-leveling-best-katanas-and-pvp-combos/amp/) (combos)

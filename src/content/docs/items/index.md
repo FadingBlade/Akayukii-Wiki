@@ -1,12 +1,18 @@
 ---
 title: 'Items Overview'
-description: 'Currency, spins and codes.'
+description: 'Currency, codes, passes and badges.'
 sidebar:
   order: 0
 ---
 
-- [Codes](/items/codes/): free rewards and how to redeem them
-- [Currency & Spins](/items/currency/): Ryō, Rename Spins and XP boosts
-- [Weapon Skins](/weapons/skins/): cosmetic unlocks
+- [Codes](/items/codes/)
+- [Currency & Spins](/items/currency/)
+- [Game Passes](/items/gamepasses/)
+- [Badges](/items/badges/)
+- [Weapon Skins](/weapons/skins/)
 
-Update 1.4.0 added an in-game **Items** menu alongside story quests. Its contents are not documented yet.
+The in-game **Items** menu holds usable items such as the merchant's **wax**.
+
+## Sources
+
+[Community Trello board](https://trello.com/b/MI7oM9YQ/akayuki-steel-blossoms-red-trello) (export of 24 December 2026)
