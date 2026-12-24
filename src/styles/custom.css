@@ -1,0 +1,60 @@
+/* AKAYUKI Wiki — dark steel and crimson visual system */
+
+:root {
+  --sl-color-accent-low: #40121c;
+  --sl-color-accent: #c92843;
+  --sl-color-accent-high: #ff9aaa;
+  --sl-color-white: #f4eff1;
+  --sl-color-gray-1: #e6dfe2;
+  --sl-color-gray-2: #c7bbc0;
+  --sl-color-gray-3: #a09298;
+  --sl-color-gray-4: #716168;
+  --sl-color-gray-5: #493b41;
+  --sl-color-gray-6: #292025;
+  --sl-color-black: #0c090b;
+  --sl-font: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+:root[data-theme='dark'] {
+  --sl-color-bg: #0b090a;
+  --sl-color-bg-nav: #100d0f;
+  --sl-color-bg-sidebar: #100d0f;
+  --sl-color-hairline: #34242a;
+  --sl-color-hairline-light: #261b20;
+}
+
+:root[data-theme='light'] {
+  --sl-color-accent-low: #f8dce2;
+  --sl-color-accent: #a81732;
+  --sl-color-accent-high: #5e0c1c;
+}
+
+.sl-markdown-content h1,
+.sl-markdown-content h2,
+.sl-markdown-content h3 {
+  letter-spacing: -0.035em;
+}
+
+.sl-markdown-content a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.sl-markdown-content img {
+  border: 1px solid var(--sl-color-hairline);
+  border-radius: 10px;
+}
+
+.sl-markdown-content table {
+  display: table;
+}
+
+::selection {
+  color: #fff;
+  background: #a81732;
+}
+
+@media (max-width: 700px) {
+  .sl-markdown-content h1 { font-size: 2rem; }
+  .sl-markdown-content h2 { font-size: 1.45rem; }
+}
