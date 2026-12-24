@@ -1,6 +1,6 @@
 ---
 title: Game Information
-description: General information and introductory guides for AKAYUKI: Steel Blossoms Red.
+description: 'General information and introductory guides for AKAYUKI: Steel Blossoms Red.'
 ---
 
 # Game Information
