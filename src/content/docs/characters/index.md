@@ -1,6 +1,6 @@
 ---
 title: Characters
-description: Character database for AKAYUKI: Steel Blossoms Red.
+description: 'Character database for AKAYUKI: Steel Blossoms Red.'
 ---
 
 # Characters
