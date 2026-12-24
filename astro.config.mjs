@@ -8,9 +8,13 @@ export default defineConfig({
       description: 'The community encyclopedia for AKAYUKI: Steel Blossoms Red.',
       defaultLocale: 'root',
       customCss: ['./src/styles/custom.css'],
-      social: {
-        github: 'https://github.com/FadingBlade/Akayukii-Wiki',
-      },
+      social: [
+        {
+          icon: 'github',
+          label: 'GitHub',
+          href: 'https://github.com/FadingBlade/Akayukii-Wiki',
+        },
+      ],
       sidebar: [
         { label: 'Wiki', items: [{ label: 'Main Page', link: '/' }] },
         { label: 'Game Information', items: [{ autogenerate: { directory: 'game-information' } }] },
