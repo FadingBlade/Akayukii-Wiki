@@ -39,7 +39,7 @@ No patch notes found.
 - Walk speed up 5% for katana and Tachi
 - Bug fixes
 
-One source dates this update 26 November.
+Other sources date this update 19 or 26 November.
 
 ## 1.4.0 (13 November 2026)
 - Hill temple with bonfires and NPCs, and a hidden weapon

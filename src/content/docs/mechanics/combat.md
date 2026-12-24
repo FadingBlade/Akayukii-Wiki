@@ -20,10 +20,23 @@ Attacks are steered by hand: hold left click and swipe, and the blade follows. F
 
 Blades collide. A guard can parry, and clashes cost [poise](/mechanics/poise/). Update 1.3.11 stopped clean hits from passing through bodies at point-blank range.
 
+## Reported combos
+
+| Combo | Inputs |
+| --- | --- |
+| Dash Kick | Dash, kick (**F**), then follow with sword attacks |
+| Dash Cut | Dash in, then Downward Cut |
+
+Timing has not been tested by the sources. Other named moves are Side Dash, Lock On, Draw, Sheath and Wipe Sword.
+
+## Arenas
+
+New players start in a beginner arena and later move to the main arena, where opponents are tougher. What triggers the move is unconfirmed.
+
 ## Duels
 
 A 1v1 challenge is **first to 3 kills**. Lock on to an opponent with **Q**. Update 1.4.0 added **sumo rings** to the map.
 
 ## Sources
 
-[Combat guide](https://akayuki-steel-blossoms-red.wiki/combat/akayuki-steel-blossoms-red-combat-guide) · [Weapons and combat mechanics](https://akayukigame.wiki/weapons/akayuki-weapons) · [Update log](https://akayuki-steel-blossoms-red.wiki/updates)
+[ArcadeWiki](https://arcadewiki.com/games/akayuki/beginner-guide/) · [Roonby guide](https://roonby.com/2026/11/12/akayuki-steel-blossoms-red-roblox-guide-fast-leveling-best-katanas-and-pvp-combos/amp/) · [Combat guide](https://akayuki-steel-blossoms-red.wiki/combat/akayuki-steel-blossoms-red-combat-guide) · [Weapons and combat mechanics](https://akayukigame.wiki/weapons/akayuki-weapons) · [Update log](https://akayuki-steel-blossoms-red.wiki/updates)

@@ -14,6 +14,6 @@ Help fill these gaps with screenshots, Trello cards or Discord patch notes.
 - Every family name, its buffs and roll odds
 - All 48 Path of the Sword objectives
 - Boss and NPC roster
-- Stats for each forged blade
+- Names and stats for forge upgrades 1 to 7 and 9
 - Game pass and badge lists
 - Mobile and console controls

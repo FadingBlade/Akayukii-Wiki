@@ -8,7 +8,8 @@ sidebar:
 | Location | Description |
 | --- | --- |
 | **Dojo** | Six-step tutorial with a straw mat and practice dummy |
-| **Arena** | The main fighting ground in the snowy valley |
+| **Beginner arena** | Where new players start |
+| **Main arena** | Tougher opponents; the promotion requirement is unconfirmed |
 | **Hill Temple** | Opened in 1.4.0 with bonfires and NPCs. The gate closes at night |
 | **Sumo rings** | Added in 1.4.0 |
 | **Forge** | Where blade upgrades are applied |
@@ -18,4 +19,4 @@ sidebar:
 
 ## Sources
 
-[Update log](https://akayuki-steel-blossoms-red.wiki/updates) · [Tachi guide](https://akayuki.codes/guides/tachi/) · [Bamboo course guide](https://akayukigame.wiki/weapons/tachi)
+[ArcadeWiki](https://arcadewiki.com/games/akayuki/beginner-guide/) · [Update log](https://akayuki-steel-blossoms-red.wiki/updates) · [Tachi guide](https://akayuki.codes/guides/tachi/) · [Bamboo course guide](https://akayukigame.wiki/weapons/tachi)
