@@ -4,38 +4,45 @@ description: 'The community encyclopedia for AKAYUKI: Steel Blossoms Red.'
 template: splash
 hero:
   title: AKAYUKI
-  tagline: Steel Blossoms Red · Community Wiki
+  tagline: 'Steel Blossoms Red · The community wiki for the Ronin Update'
+  image:
+    file: ../../assets/hero.svg
+    alt: A katana crossing a red moon amid falling blossoms
   actions:
-    - text: Explore the Wiki
-      link: /game-information/
+    - text: Start here
+      link: /game-information/beginner-guide/
       icon: right-arrow
-    - text: Browse Characters
-      link: /characters/
+    - text: Get codes
+      link: /items/codes/
       variant: minimal
 ---
 
-## Welcome to the AKAYUKI Wiki
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
 
-This is a community-maintained encyclopedia for **AKAYUKI: Steel Blossoms Red** on Roblox.
+:::tip[Version 1.5.1 · Updated 24 December 2026]
+`RONIN2K26` is listed as active: 10,000 Ryō, 1,500 Rename Spins and 2x XP. [All codes](/items/codes/)
+:::
 
-Explore documented game information, mechanics, characters, equipment, locations, and updates.
+## Learn the blade
 
-## Explore the encyclopedia
+<CardGrid>
+  <LinkCard title="Beginner Guide" href="/game-information/beginner-guide/" description="Dojo, first cuts, first forge upgrade." />
+  <LinkCard title="Combat" href="/mechanics/combat/" description="Swipe-steered swings and instant kills." />
+  <LinkCard title="Draw Styles" href="/mechanics/draw-styles/" description="Iai, Dual Wield and One Hand." />
+  <LinkCard title="The Forge" href="/mechanics/forge/" description="Ten upgrades on the road to Muramasa." />
+  <LinkCard title="Family Names" href="/mechanics/family-names/" description="Rolls, rarities and buffs." />
+  <LinkCard title="Tachi" href="/weapons/tachi/" description="Restorations and level stages." />
+</CardGrid>
 
-| Category | Description |
-| --- | --- |
-| [Game Information](/game-information/) | General game information and guides |
-| [Game Mechanics](/mechanics/) | Gameplay systems and mechanics |
-| [Characters](/characters/) | Character database |
-| [Weapons & Equipment](/weapons/) | Weapons and equipment |
-| [Locations](/locations/) | World and location information |
-| [Items](/items/) | Items and inventory |
-| [Factions](/factions/) | Factions and organizations |
-| [Updates](/updates/) | Update history and changes |
-| [Community](/community/) | Wiki guidelines and contribution information |
+## Explore the valley
 
-## About this wiki
+<CardGrid>
+  <LinkCard title="Locations" href="/locations/" description="Temple, sumo rings, bamboo course." />
+  <LinkCard title="Quests" href="/mechanics/progression/" description="Path of the Sword and achievements." />
+  <LinkCard title="Skins" href="/weapons/skins/" description="How to get each known skin." />
+  <LinkCard title="Updates" href="/updates/" description="What changed, version by version." />
+</CardGrid>
 
-This encyclopedia is maintained by the community. Articles should be accurate, sourced where possible, and kept up to date.
-
-**Editorial standard:** Do not present rumors, speculation, or unverified mechanics as confirmed facts.
+<Card title="How reliable is this?" icon="information">
+Facts come from the official Roblox pages and community guides, with sources on most pages. Nothing here was tested in game by the editor. See the [open questions](/community/open-questions/).
+</Card>

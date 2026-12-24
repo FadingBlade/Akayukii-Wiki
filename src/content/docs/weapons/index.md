@@ -1,10 +1,19 @@
 ---
-title: Weapons & Equipment
-description: Documented weapons, equipment, and related systems.
+title: 'Weapons'
+description: 'Katana, Tachi and weapon skins.'
+sidebar:
+  order: 1
 ---
 
-# Weapons & Equipment
+| Weapon | Status |
+| --- | --- |
+| [Katana](/weapons/katana/) | Starting weapon |
+| [Tachi](/weapons/tachi/) | Documented; how to get the base blade is unconfirmed |
+| Tanto | Named in a community video title; no details yet |
+| EI sword | Mentioned by one community guide as having a long dash |
 
-This section covers documented weapons and equipment.
+See also [Skins](/weapons/skins/) and [Draw Styles](/mechanics/draw-styles/).
 
-Record names, statistics, acquisition methods, and effects only when verified.
+## Sources
+
+[Tachi guide](https://akayuki.codes/guides/tachi/) · [Bamboo course guide](https://akayukigame.wiki/weapons/tachi) · [Video: Tachi, Tanto and Bamboo Skin](https://www.youtube.com/watch?v=nOvIAwPdXmA)

@@ -1,24 +1,27 @@
 ---
-title: Community
-description: Wiki policies, editing standards, and contribution guidance.
+title: 'Contributing'
+description: 'Official links and editing standards.'
+sidebar:
+  order: 1
 ---
 
-# Community
+## Official links
 
-This section explains how to contribute to the AKAYUKI Wiki.
+- [Play on Roblox](https://www.roblox.com/games/137434708718714/AKAYUKI-Steel-Blossoms-Red)
+- [Roblox group](https://www.roblox.com/communities/549473894/akayuki-steel-blossoms-red)
+- [Discord](https://discord.com/invite/rygn5xXYbK) (invite as listed by several guides)
+- [Developer's Trello board](https://trello.com/b/MI7oM9YQ/akayuki-steel-blossoms-red-trello) (not yet incorporated into this wiki)
 
 ## Editing standards
 
-- Keep articles neutral, clear, and factual.
-- Do not add rumors or speculation as confirmed information.
-- Use in-game evidence or reliable official sources where possible.
-- Explain uncertain or changing information clearly.
-- Avoid copying text from other wikis without permission and attribution.
+- Keep articles neutral, clear and factual.
+- Do not present rumours as confirmed. Say when sources disagree.
+- Link a source for new facts.
+- Write in your own words; do not copy other wikis.
+- Use only images you made or have permission to use.
 
-## Article structure
+:::caution
+Never enter your Roblox password on a wiki or code site.
+:::
 
-Use descriptive titles, concise introductions, meaningful headings, and tables where they improve readability.
-
-## Images
-
-Use relevant screenshots and original or properly licensed images. Add useful alternative text.
+This is a fan project, not affiliated with Roblox or the game's developer.

@@ -7,6 +7,10 @@ export default defineConfig({
       title: 'AKAYUKI Wiki',
       description: 'The community encyclopedia for AKAYUKI: Steel Blossoms Red.',
       defaultLocale: 'root',
+      head: [
+        { tag: 'link', attrs: { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@700;800&display=swap' } },
+      ],
+      editLink: { baseUrl: 'https://github.com/FadingBlade/Akayukii-Wiki/edit/main/' },
       customCss: ['./src/styles/custom.css'],
       social: [
         {
@@ -16,14 +20,13 @@ export default defineConfig({
         },
       ],
       sidebar: [
-        { label: 'Wiki', items: [{ label: 'Main Page', link: '/' }] },
-        { label: 'Game Information', items: [{ autogenerate: { directory: 'game-information' } }] },
-        { label: 'Game Mechanics', items: [{ autogenerate: { directory: 'mechanics' } }] },
+        { label: 'Main Page', link: '/' },
+        { label: 'Start Here', items: [{ autogenerate: { directory: 'game-information' } }] },
+        { label: 'Mechanics', items: [{ autogenerate: { directory: 'mechanics' } }] },
+        { label: 'Weapons', items: [{ autogenerate: { directory: 'weapons' } }] },
+        { label: 'World', items: [{ autogenerate: { directory: 'locations' } }] },
         { label: 'Characters', items: [{ autogenerate: { directory: 'characters' } }] },
-        { label: 'Weapons & Equipment', items: [{ autogenerate: { directory: 'weapons' } }] },
-        { label: 'Locations', items: [{ autogenerate: { directory: 'locations' } }] },
-        { label: 'Items', items: [{ autogenerate: { directory: 'items' } }] },
-        { label: 'Factions', items: [{ autogenerate: { directory: 'factions' } }] },
+        { label: 'Items & Codes', items: [{ autogenerate: { directory: 'items' } }] },
         { label: 'Updates', items: [{ autogenerate: { directory: 'updates' } }] },
         { label: 'Community', items: [{ autogenerate: { directory: 'community' } }] },
       ],

@@ -58,3 +58,39 @@
   .sl-markdown-content h1 { font-size: 2rem; }
   .sl-markdown-content h2 { font-size: 1.45rem; }
 }
+
+/* Headings in a brush-era serif */
+h1, h2, .site-title {
+  font-family: 'Shippori Mincho', 'Hiragino Mincho ProN', 'Yu Mincho', Georgia, serif;
+}
+
+.site-title { letter-spacing: 0.08em; }
+
+.hero {
+  border-bottom: 1px solid var(--sl-color-hairline);
+}
+
+.hero h1 { letter-spacing: 0.12em; }
+
+:root[data-theme='dark'] .hero {
+  background: radial-gradient(ellipse at 75% 40%, #2a0d15 0%, transparent 60%);
+}
+
+.sl-link-card:hover {
+  border-color: var(--sl-color-accent);
+}
+
+.sl-markdown-content .sl-heading-wrapper.level-h2 {
+  display: block;
+  border-bottom: 1px solid var(--sl-color-hairline);
+  padding-bottom: 0.25rem;
+}
+
+.sl-markdown-content table {
+  width: 100%;
+  overflow-x: auto;
+}
+
+@media (max-width: 700px) {
+  .sl-markdown-content table { display: block; }
+}
